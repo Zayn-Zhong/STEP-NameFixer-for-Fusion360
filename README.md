@@ -20,6 +20,12 @@ STEP NameFixer 是一个轻量级 Python 工具，用于解决一个常见的 CA
 
 STEP NameFixer 会自动扫描 STEP 文件，识别文件中**所有字符串**的编码（PRODUCT 零部件名称、描述、文件名、实体/特征名称等），并把确认无误的 GBK 字符串转换为 **STEP Part 21 标准的 `\X2\...\X0\` Unicode 表示**，不修改任何 CAD 几何数据。
 
+## 效果对比
+
+| 修复前（Fusion 360 中乱码） | 修复后（中文正常显示） |
+| --- | --- |
+| ![修复前](before.png) | ![修复后](after.png) |
+
 ## 特性
 
 - 自动扫描 `.step` / `.stp` 文件（当前目录、指定文件或目录，Windows 下支持直接拖拽文件到脚本上）
@@ -185,7 +191,7 @@ STEP 是一个庞大的标准，不同 CAD 系统对文本编码的实现各不�
 
 ## 问题反馈
 
-遇到问题或功能建议，欢迎在 [GitHub Issues](https://github.com/YourGitHubName/STEP_NameFixer/issues) 提交，附上：
+遇到问题或功能建议，欢迎在 [GitHub Issues](https://github.com/Zayn-Zhong/STEP-NameFixer-for-Fusion360/issues) 提交，附上：
 
 - 程序版本（`python STEP_NameFixer.py --version`）
 - 出错时的完整输出（可用 `-v` 获取详细堆栈）
@@ -195,4 +201,4 @@ STEP 是一个庞大的标准，不同 CAD 系统对文本编码的实现各不�
 
 [MIT License](LICENSE)
 
-Copyright (c) 2025 YourGitHubName
+Copyright (c) 2025 Zayn-Zhong

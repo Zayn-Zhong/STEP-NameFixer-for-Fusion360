@@ -20,6 +20,12 @@ may appear as:
 
 STEP NameFixer scans STEP files, detects the encoding of **every string** in the file (PRODUCT component names, descriptions, file names, entity/feature names, etc.), and converts confirmed GBK strings into the **STEP Part 21 standard `\X2\...\X0\` Unicode representation** — without touching any CAD geometry.
 
+## Screenshots
+
+| Before (garbled in Fusion 360) | After (Chinese displayed correctly) |
+| --- | --- |
+| ![Before](before.png) | ![After](after.png) |
+
 ## Features
 
 - Automatically scan `.step` / `.stp` files (current directory, specific files/folders, or drag & drop onto the script on Windows)
@@ -185,7 +191,7 @@ One more caveat: **GBK and Latin-1 (cp1252) have byte-level ambiguity that canno
 
 ## Feedback
 
-For issues or feature requests, please open an issue at [GitHub Issues](https://github.com/YourGitHubName/STEP_NameFixer/issues) and include:
+For issues or feature requests, please open an issue at [GitHub Issues](https://github.com/Zayn-Zhong/STEP-NameFixer-for-Fusion360/issues) and include:
 
 - Program version (`python STEP_NameFixer.py --version`)
 - The full output when the problem occurs (use `-v` for a detailed traceback)
@@ -195,4 +201,4 @@ For issues or feature requests, please open an issue at [GitHub Issues](https://
 
 [MIT License](LICENSE)
 
-Copyright (c) 2025 YourGitHubName
+Copyright (c) 2025 Zayn-Zhong
